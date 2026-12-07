@@ -1345,11 +1345,17 @@
   {
    "id": 598032087,
    "play": false,
-   "char": "",
+   "char": "Новый персонаж",
    "name": "Kayn Sententia",
    "photo": "https://sun9-37.vkuserphoto.ru/s/v1/ig2/HH5_US3Fx5aRxisrvL1kjLk6tt9EmltbvoYGd8uX66mXJSc4qvF_OVb6zYnRlIVzMJuFMGXthA8YtfqrSF6SEXjVoHHPkg.jpg?quality=95&crop=450,161,1550,1550&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
    "role": "member",
-   "left": false
+   "left": false,
+   "chars": [
+    {
+     "id": "cmxdeabjt4sp",
+     "name": "Новый персонаж"
+    }
+   ]
   },
   {
    "id": 676727135,
