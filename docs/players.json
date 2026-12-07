@@ -695,7 +695,7 @@
   {
    "id": 813187189,
    "play": true,
-   "char": "Халаскер, Риисус Корд, Криг Ацерберус, Люкориф",
+   "char": "Халаскер, Риисус Корд, Криг Ацерберус, Люкориф, Новый персонаж",
    "name": "Влад Павлов",
    "photo": "https://sun1-85.vkuserphoto.ru/s/v1/ig2/lTyC9LmwxyrpUuCrWri2FXfnGtoeJoDjShyK-T9dIY19qNNe4eOgCFQjjDIKlhuSVhIwsToSbdLjXBGVjLzj4uFx.jpg?quality=95&crop=125,1,981,981&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
@@ -724,6 +724,10 @@
      "id": "cmvig66bss6r",
      "name": "Люкориф",
      "fac": "shadows"
+    },
+    {
+     "id": "cmxde3kxq1un",
+     "name": "Новый персонаж"
     }
    ]
   },
