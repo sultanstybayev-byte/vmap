@@ -87,18 +87,6 @@
    ]
   },
   {
-   "id": 316981455,
-   "play": false,
-   "char": "",
-   "name": "Шейли Элесмора",
-   "photo": "https://sun1-27.vkuserphoto.ru/s/v1/ig2/hoIui-nSyew6DhRYET042zmHwGQo8AIRIW3YSWY-XWUBZnU2Ol2twN2aomAkndZMXaFF5BJtvROiSZEGAnGlPJ-g.jpg?quality=95&crop=79,53,381,381&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
-   "role": "member",
-   "left": false,
-   "chars": [],
-   "heir": 625332348,
-   "away": false
-  },
-  {
    "id": 320274126,
    "play": true,
    "char": "Мирос, Лилия Этерис, Агато Лиамс, Кот Чумка, Эдмер, Доменик, Родерик фа Лемрой, Авель [Ветерок], Джорах Морритоф, Элиас Торн, Кайра Мора, Берн",
@@ -1313,6 +1301,19 @@
  ],
  "updated": "7 декабря 2026 г.",
  "removed": [
+  {
+   "id": 316981455,
+   "play": false,
+   "char": "",
+   "name": "Шейли Элесмора",
+   "photo": "https://sun1-27.vkuserphoto.ru/s/v1/ig2/hoIui-nSyew6DhRYET042zmHwGQo8AIRIW3YSWY-XWUBZnU2Ol2twN2aomAkndZMXaFF5BJtvROiSZEGAnGlPJ-g.jpg?quality=95&crop=79,53,381,381&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
+   "role": "member",
+   "left": false,
+   "chars": [],
+   "heir": 625332348,
+   "away": false,
+   "removedAt": "7 декабря 2026 г."
+  },
   {
    "id": 817093997,
    "play": false,
