@@ -734,7 +734,7 @@
   {
    "id": 835922526,
    "play": true,
-   "char": "Сара Дальман",
+   "char": "Сара Дальман, Новый персонаж",
    "name": "Саша Наранча",
    "photo": "https://sun1-26.vkuserphoto.ru/s/v1/ig2/V5HF78jsok51ImqqJi6EfmXRJ3oN7snP1nVfnqTJJy71lBsFuXKWuXF9C7Kcz2yz4LX2Q5UbUtlv-ZWgoAR4WdCb.jpg?quality=95&crop=0,26,1228,1228&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
@@ -743,6 +743,10 @@
     {
      "id": "cmvig252s5wa",
      "name": "Сара Дальман"
+    },
+    {
+     "id": "cmxde48y63gl",
+     "name": "Новый персонаж"
     }
    ]
   },
