@@ -1342,7 +1342,7 @@
   {
    "id": 820674057,
    "play": true,
-   "char": "Рей",
+   "char": "Рей, Новый персонаж",
    "name": "Капитан Жесть",
    "photo": "https://sun1-22.vkuserphoto.ru/s/v1/ig2/JyTsh5yYhsM6zOVt2ql9ZCYg1Nalq4i_tBkEjfRPkz0BGEEGKX4WwB9oqUokPfQkD8fif8hc0F61amK-LJJRDDj5.jpg?quality=95&crop=0,276,1200,1200&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
@@ -1351,6 +1351,10 @@
     {
      "id": "cmxddywsf51r",
      "name": "Рей"
+    },
+    {
+     "id": "cmxde804fis7",
+     "name": "Новый персонаж"
     }
    ]
   },
