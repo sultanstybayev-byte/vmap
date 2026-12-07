@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script src="js/vk-bridge.min.js"></script>
-<script>if(/(^|[?&])vk_/.test(location.search)&&window.vkBridge)vkBridge.send("VKWebAppInit").catch(function(){});</script>
+<script>(function(){if(!/(^|[?&])vk_/.test(location.search))return;try{if(window.vkBridge&&window.vkBridge.send){window.vkBridge.send("VKWebAppInit").catch(function(){});return}var m="VKWebAppInit";if(window.AndroidBridge&&window.AndroidBridge[m])window.AndroidBridge[m]("{}");else if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[m])window.webkit.messageHandlers[m].postMessage({});else if(window.parent!==window)window.parent.postMessage({handler:m,params:{},type:"vk-connect"},"*")}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Атлас земель</title>
 <link rel="stylesheet" href="fonts/gf.css">
