@@ -1,6 +1,24 @@
 {
  "list": [
   {
+   "id": "gmxddvsox",
+   "kind": "pc",
+   "n": "Кошмар",
+   "pid": 855054806,
+   "cid": "cmvtq0nnmfqa",
+   "player": "Владимир Калашников",
+   "fac": "",
+   "char": {
+    "id": "cmvtq0nnmfqa",
+    "name": "Кошмар"
+   },
+   "cause": "Пал от своих же снов",
+   "date": "7 декабря",
+   "ep": "",
+   "killers": [],
+   "pts": 3
+  },
+  {
    "id": "gmxddvi57",
    "kind": "pc",
    "n": "Гьер Ладак",
