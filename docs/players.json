@@ -1063,7 +1063,7 @@
   {
    "id": 200005932387,
    "play": true,
-   "char": "Сигизмунд",
+   "char": "Сигизмунд, Новый персонаж",
    "name": "Warlord Gizmo",
    "photo": "https://sun1-83.vkuserphoto.ru/s/v1/ig2/lFObFLzggZ6I1EAT34ew1gL7mwjf1C5sQ4PoW-3nU6kNGHippE7h1qCggu3AE3o_HRhexzC09Oo040P04Umz2cRz.jpg?quality=95&crop=223,0,871,871&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
@@ -1072,6 +1072,10 @@
     {
      "id": "cmvnmfh9d1xb",
      "name": "Сигизмунд"
+    },
+    {
+     "id": "cmxddy9sa0fj",
+     "name": "Новый персонаж"
     }
    ]
   },
