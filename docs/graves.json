@@ -1,6 +1,25 @@
 {
  "list": [
   {
+   "id": "gmxddwavg",
+   "kind": "pc",
+   "n": "Элио",
+   "pid": 578045749,
+   "cid": "cmvig6qmgkdg",
+   "player": "Лукас Кранах",
+   "fac": "none",
+   "char": {
+    "id": "cmvig6qmgkdg",
+    "name": "Элио",
+    "fac": "none"
+   },
+   "cause": "Его воспевает тень",
+   "date": "7 декабря",
+   "ep": "",
+   "killers": [],
+   "pts": 3
+  },
+  {
    "id": "gmxddvsox",
    "kind": "pc",
    "n": "Кошмар",
