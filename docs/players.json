@@ -17,7 +17,7 @@
    "name": "Станислав Иванов",
    "photo": "https://sun1-29.vkuserphoto.ru/s/v1/ig2/JIaPdkK-EsQBko5TzAuSybqAb6yDvwSLVbDSDfSDnsnXkPxV916AVxQmTx9INP5PdXHm38Pm8wIlgnEqDgI9nqLy.jpg?quality=96&crop=18,48,823,823&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -67,7 +67,7 @@
    "name": "Адриан Д'арк",
    "photo": "https://sun9-68.vkuserphoto.ru/s/v1/ig1/L5y7hpkenJ5UDpfYHnK7nsTEmspUMYK2k1tKsIKvpHunNWhIBnLHPE_3jy-HB1iATqA4hMPn.jpg?quality=96&crop=0,59,1000,1000&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -75,7 +75,7 @@
    "play": true,
    "char": "Элеонора Ван Гримм [Сенека Бладватерфолл]",
    "name": "Феликс Шрёдингер",
-   "photo": "https://sun1-18.vkuserphoto.ru/s/v1/ig2/ew0ZhXZSPxZUErM8x8QE5HEPmyLJIYQrlCIJjPwI_NLStroem-p5Aq2wxZttkagQpnxD8gHfjbil3lSinCGSf8Wt.jpg?quality=95&crop=161,80,697,697&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
+   "photo": "https://sun1-27.vkuserphoto.ru/s/v1/ig2/jMHEXNAYiGqbdMHVts8jpuT8SNt32CCP6xgGttOyHcJ42DyaJA4hBMOUOyCRn1IOXVZYY8nMgT8ld7-PjxIRQLKJ.jpg?quality=95&crop=170,514,1749,1749&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -102,7 +102,7 @@
    "play": true,
    "char": "Мирос, Лилия Этерис, Агато Лиамс, Кот Чумка, Эдмер, Доменик, Родерик фа Лемрой, Авель [Ветерок], Джорах Морритоф, Элиас Торн, Кайра Мора, Берн",
    "name": "Анастасия Неборак",
-   "photo": "https://sun1-26.vkuserphoto.ru/s/v1/ig2/LvqsLHecUR5_hkHxq6ZLLlQf5rEDA9CZbfYwa_rrDhiNZJONfaHsizx-lXq71Sc9ZMFYSqxe1-OcH5QOMaJ6kxej.jpg?quality=95&crop=6,53,593,593&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
+   "photo": "https://sun1-94.vkuserphoto.ru/s/v1/ig2/J7yjEUfugmXX9XK7vMjCucBLCYSfTW9pzOPfygSAX01RN11ieX8JeqKqjfJ6Fp3mlHMlOlkUSsOkhiGqD3iCQdQD.jpg?quality=95&crop=91,161,723,723&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -201,7 +201,7 @@
    "play": true,
    "char": "Эллеттра Салларри",
    "name": "Hungry Moray",
-   "photo": "https://sun1-18.vkuserphoto.ru/s/v1/ig2/XWRGs27zAPnLsfsjxT2pxNgo_br_ykMCD4Rk39Kf84RhdKcZhyXH-JwIL7LGSKp0WcHkiF1kIwk7uMSDOJvsKFpM.jpg?quality=95&crop=81,187,617,617&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
+   "photo": "https://sun1-19.vkuserphoto.ru/s/v1/ig2/oYNP9WJt2_J9L5FHXCDIXC1-oi_ZCsRuKMTYx2zfZTru5D4WHPBaMUFQJm09cCbijdhdtF0yvT5V0aOwq77-2Tzm.jpg?quality=95&crop=2,26,1085,1085&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -238,7 +238,7 @@
    "name": "Тимофей Волков",
    "photo": "https://sun9-15.vkuserphoto.ru/s/v1/ig2/lKO4Fvai40ug9OhHF75i_pwSfdTKyxgscX_u5cTEnsI5eFIb2bo9pTRPnXU8QmLcnqCBHwWcRnhuG1CdEVwNXQhi.jpg?quality=95&crop=93,92,320,320&as=32x32,48x48,72x72,108x108,160x160,240x240&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -248,7 +248,7 @@
    "name": "Анастасия Симонова",
    "photo": "https://sun1-16.vkuserphoto.ru/s/v1/ig2/MhooK7afD64ml0zzNZmMWUTHfsL7zyRE221mLAY4E81QGz9FyMWdje2YXA1zWIhhPzgqK3Q3ddaTRkqmhqixMluq.jpg?quality=95&crop=213,837,1168,1168&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -258,7 +258,7 @@
    "name": "Максим Рязанцев",
    "photo": "https://sun1-24.vkuserphoto.ru/s/v1/ig2/x3f1D1gKFQwBW2cINyr0RCP2LrVtpY6gH9AvCBjSX_8JJSFrfH9sFFewZq_2yZoCBJsbTdvvroxUiL0TtxYeIhx6.jpg?quality=95&crop=37,2,699,699&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -284,7 +284,7 @@
    "name": "Даша Волкова",
    "photo": "https://sun9-38.vkuserphoto.ru/s/v1/ig2/tGvUXR_TZvWdYg9KJfOvDyBCsA3qjASgcQok4VQdx-0KItAnKEJx4TTZ1TvjLlLo1m6ianx_ZGoueLvWMBiwskGc.jpg?quality=95&crop=683,45,427,427&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -321,7 +321,7 @@
    "play": true,
    "char": "Иден, Тарис Кха‑Зар, Вортигерн Пендра́гон, Идрис, Белль, Феликс Торнвуд",
    "name": "Cloudy Moth",
-   "photo": "https://sun1-30.vkuserphoto.ru/s/v1/ig2/yQjkmIS7MiPtkuARsZ6YJU1zQ6QmQKUYWolwrLhKGuP6t18uDhnzsHqCeYLGsCVPYf0JpFj54C3878BzLJuvCh5h.jpg?quality=95&crop=0,0,1189,1189&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
+   "photo": "https://sun1-47.vkuserphoto.ru/s/v1/ig2/SivbXehA_VuGh0f8ys1Cr0QokK0oQ7Ox8XH7nGIms1SiIYk2k2e3cqQlCcqMyIvS7feYC9x3exoy9tPJWKGEi3hA.jpg?quality=95&crop=20,43,592,592&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -395,7 +395,7 @@
    "name": "Лукас Кранах",
    "photo": "https://sun1-55.vkuserphoto.ru/s/v1/ig2/ZZ7M_mgm48ChG3rQsYCjH53Yom5jJrfIbqpv-tziMDDbBi3BNVpn1SErvWFOeInR7MDfq1fvvg4tVme_bx7skGSh.jpg?quality=95&crop=224,0,628,628&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": [
     {
      "id": "cmvig6qmgkdg",
@@ -411,7 +411,7 @@
    "name": "Нерисса Ре-Шахараам",
    "photo": "https://sun1-24.vkuserphoto.ru/s/v1/ig2/IHlMyAV_QVnUt4APWnPMC3KypuBYMzttzv_CAfciqA_sLf75I85QkXQG0XWxa_K2_7fWWxZbTT6TBw8CN9o5a1qR.jpg?quality=95&crop=491,264,849,849&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -431,7 +431,7 @@
    "name": "Артём Алексеев",
    "photo": "https://sun1-24.vkuserphoto.ru/s/v1/ig2/LDeqqdSVkZjSHpOJhZMZqH5LVZ0duNbmYHn78qOfelF9OgSclvOjW5hJLWXYhaAUOI5Cgxpb2n_Rcw_zQ8559Vh_.jpg?quality=95&crop=0,310,1920,1920&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": [
     {
      "id": "cmvsi95gk2wq",
@@ -495,7 +495,7 @@
    "name": "Willy Soifer",
    "photo": "https://sun1-23.vkuserphoto.ru/s/v1/ig2/VVE_09_ZtAzuhDerN27ZsEkJHSlghSauBk14RzhMpeeusMnEwhdBd4_ffDNK0TiEm_E_4vyhg92pIKXh_ChRf94o.jpg?quality=95&crop=0,1,719,719&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -525,7 +525,7 @@
    "name": "さとる 五條",
    "photo": "https://sun9-70.vkuserphoto.ru/s/v1/ig2/BXJ7eA1ET0_U0_Y1nXZoYkaBwPAJl93wvaUBWDJJhFpgBUcNHC0kROwsr_yNy1qSAwbITL-QbxDPtX9toKTlRErH.jpg?quality=95&crop=215,130,430,430&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -535,7 +535,7 @@
    "name": "Aran Junior",
    "photo": "https://sun9-6.vkuserphoto.ru/s/v1/ig2/dSYEMUoNhhASxaH9wYQgD7lSVOD1ZROKyoZ4OTEjVpEmQKS5if1oL3pdEu4upbqnT9U4drJb4rtVTFX9EnbaPndF.jpg?quality=95&crop=364,0,659,659&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -555,7 +555,7 @@
    "name": "Lars Lavender",
    "photo": "https://sun9-2.vkuserphoto.ru/s/v1/ig2/96E2j6TmRXILnQNVCvM-geyPnVVaQxd8pZ4BEWeBria8Ak2KKs-umOnARcENr0z7kRxhynWc00dRUER7uEKuEQ-C.jpg?quality=96&crop=103,105,670,670&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": []
   },
   {
@@ -563,7 +563,7 @@
    "play": true,
    "char": "Вейна Торн, Кассандра Валенстер, Альтаир / Авель, Изольда Тирел Ксарион Тар'Веррин, Варфоломей [Люциус Брант], Соломон Мартелл, Морган Роузхартс, Мария Рувелла Роузхартс, Астольф Ренерато Доминиар, Аристей, Морох",
    "name": "Soma Rosehearts",
-   "photo": "https://sun9-66.vkuserphoto.ru/s/v1/ig2/W9r7S1kVDOFgAXZlMBBsmoxlLA2-ATL3w_tljYFR6IdthxL2rODpaulwHa_mCBf2purnntnMUVFZECcS9jzP5vS8.jpg?quality=95&crop=275,62,275,275&as=32x32,48x48,72x72,108x108,160x160,240x240&ava=1&cs=100x100",
+   "photo": "https://sun9-52.vkuserphoto.ru/s/v1/ig2/Kms6bS1Ml_ohTCi-uAMM_Xl9VmmTa5pRE0BH1KN3py_9DQ4qzC7sHpATJhlJtTSYA7yged94P6skKKBqTG-SmuQM.jpg?quality=95&crop=51,0,589,589&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
    "role": "administrator",
    "left": false,
    "chars": [
@@ -664,7 +664,7 @@
    "play": true,
    "char": "Сенза Воке, Баллиста",
    "name": "B N S H",
-   "photo": "https://sun1-20.vkuserphoto.ru/s/v1/ig2/5xuDD8Lb4-zFtGxl6PwiJBTqTSDKCOFUjsWGaedPKlthk23qls0fl_68g5LjaGjdKnCsjVf5bgtOiQup7qGq3cwr.jpg?quality=95&crop=0,853,1707,1707&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
+   "photo": "https://sun1-22.vkuserphoto.ru/s/v1/ig2/uOjaiFsYvW3XjqU1o1om3e2kyq0y9f3yfVFg8vN8eyLNNdAX0nUaqrWF2u7oJXKMWFf1FSwP64qQ0AZxL4eKVJp-.jpg?quality=95&crop=319,0,1920,1920&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -691,7 +691,7 @@
    "play": true,
    "char": "Халаскер, Риисус Корд, Криг Ацерберус, Люкориф",
    "name": "Влад Павлов",
-   "photo": "https://sun1-25.vkuserphoto.ru/s/v1/ig2/5ZCyEfDFmJ5RpDEQf8lz7csjk0MvjW1VspF1Br00nyr3OYyCrLmAnitl9jpBJhXcxtllR3IW5zH1UC28Kn6jExRM.jpg?quality=96&crop=74,74,588,588&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
+   "photo": "https://sun1-85.vkuserphoto.ru/s/v1/ig2/lTyC9LmwxyrpUuCrWri2FXfnGtoeJoDjShyK-T9dIY19qNNe4eOgCFQjjDIKlhuSVhIwsToSbdLjXBGVjLzj4uFx.jpg?quality=95&crop=125,1,981,981&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -726,7 +726,7 @@
    "play": true,
    "char": "Сара Дальман",
    "name": "Саша Наранча",
-   "photo": "https://sun9-54.vkuserphoto.ru/s/v1/ig2/p2al2c0iuF5Kyimp6_eZG3v1WUXc4P2zAX_68DYzJ1Eyi0PTdpIXxe1rx8e2P2TuoGgNZpltYAlBKTQVCC0n7V29.jpg?quality=95&crop=172,86,775,775&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-26.vkuserphoto.ru/s/v1/ig2/V5HF78jsok51ImqqJi6EfmXRJ3oN7snP1nVfnqTJJy71lBsFuXKWuXF9C7Kcz2yz4LX2Q5UbUtlv-ZWgoAR4WdCb.jpg?quality=95&crop=0,26,1228,1228&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -789,7 +789,7 @@
    "play": true,
    "char": "Матиас Вельт, Отец Лоренс Вейн, Астерион Грейвс",
    "name": "Рыб Ко",
-   "photo": "https://sun9-56.vkuserphoto.ru/s/v1/ig2/XkYL_A41k9wSWkQZMOdRgDm6VkVYZv5U0OQHNzCiARitLpRK2s4Yuwnz2IJc4b7N-r8rex6LvaQOte5NZ4kTS8xI.jpg?quality=95&crop=0,0,733,733&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-86.vkuserphoto.ru/s/v1/ig2/PLqjYZPjfuI6-sR_j-cvR__ZaztAJWvkelHMwO73thB_8rP7FLPoVQT1vSeDKSwXkAKu977W0xnfci6rdbph4Ur2.jpg?quality=95&crop=0,0,1104,1104&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -857,8 +857,8 @@
    "id": 1089611600,
    "play": true,
    "char": "Алдрик",
-   "name": "Green Smite",
-   "photo": "https://sun1-84.vkuserphoto.ru/s/v1/ig2/o1eMsOUztqSDQ0qdR6Eh8paWWvJC-EWonFKDa4vD7Ni6Uur0Q_E0hShPHItFtTD5tgZG5EFRPoGJLh8DxNv79VhC.jpg?quality=95&crop=156,3,580,580&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
+   "name": "Grinch Smite",
+   "photo": "https://sun1-57.vkuserphoto.ru/s/v1/ig2/GvE4SEddsWa635FFeSTH7gRJlvd6jNfMhehngT0fzL0tkiAgZ_5N9bVNwUgQ-mdGlR6pHy_ZIpYc2hFwmenMp-yb.jpg?quality=95&crop=57,272,1203,1203&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "editor",
    "left": false,
    "chars": [
@@ -873,7 +873,7 @@
    "play": true,
    "char": "Ария Моншард-Зелиал |, Элита, Айзек Стормхилл, Сэрафина Нивалиас, Вера Нортвудд",
    "name": "Ася Ким",
-   "photo": "https://sun1-24.vkuserphoto.ru/s/v1/ig2/2LoXEWqDRodESiF3Ha2aR0Wpa7ZRdq7_G1t-XSOnDoKpwVonUKXJ1b25lvbjiabwU3x-wMftYgHPQW58x8nDXKZA.jpg?quality=95&crop=111,21,1082,1082&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
+   "photo": "https://sun1-21.vkuserphoto.ru/s/v1/ig2/_hj8-RLIm-YDkIszobAm5z_rYSZa8gF0vzlRR_XDSCwhviGmYOLtjDWttoh67lToFKC88ow9OJMvamQBV8-NH7B6.jpg?quality=95&crop=195,359,947,947&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "ank": [
@@ -918,7 +918,7 @@
    "play": true,
    "char": "Моргана Эшворд",
    "name": "Моргана Эшворд",
-   "photo": "https://sun9-66.vkuserphoto.ru/s/v1/ig2/vYAWRdru-roR7pWjT5ct8s6ATjZ0Xu9yOjKlh5guDmwSdtFvknXkDRuThOIvtm1Y_M2aUf0TymKeZWdyGsd9awG2.jpg?quality=95&crop=75,0,723,723&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun9-72.vkuserphoto.ru/s/v1/ig2/3ZADRdRHywv9a2gvL6IJLoS6vywvu7WSEL7SUhYO4NRilXAU8BrWOwy0cq55B8O_MRPQA5ZRbkmsvvvpap4lIW7i.jpg?quality=95&crop=0,0,2048,2048&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
    "role": "creator",
    "left": false,
    "chars": [
@@ -932,7 +932,7 @@
   {
    "id": 252557399,
    "name": "Саша Жандоров",
-   "photo": "https://sun1-17.vkuserphoto.ru/s/v1/ig2/L9VofJ2itQ7xhc5qFeb49sYU1tvlv5KJGtD0AdoBhfe8cl6OPLavAF6v47rlkINvq0U-KSRLzPxY3lCIiOkfYq-X.jpg?quality=96&crop=55,55,441,441&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
+   "photo": "https://sun1-55.vkuserphoto.ru/s/v1/ig2/L9VofJ2itQ7xhc5qFeb49sYU1tvlv5KJGtD0AdoBhfe8cl6OPLavAF6v47rlkINvq0U-KSRLzPxY3lCIiOkfYq-X.jpg?quality=96&crop=55,55,441,441&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
    "role": "member",
    "play": true,
    "chars": [
@@ -948,7 +948,7 @@
   {
    "id": 295060614,
    "name": "Petra Gardner",
-   "photo": "https://sun1-27.vkuserphoto.ru/s/v1/ig2/JLP153Wc3jdhBgoNCLXc_cetseO5FMkK77QCuUkwArwxgFXdScZTJnI-TdGIRJ7Bxy1gvPW1OuZPAva0IesCHQfd.jpg?quality=95&crop=0,0,736,736&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-95.vkuserphoto.ru/s/v1/ig2/v60-b14qAWsq9zvPKeiCmOonPMOMSZHxubYHRCzgjHOafUsY8s6MRU7GJRV95cP2ZxEkoPBplM5SzOmJnAYNMvfS.jpg?quality=95&crop=0,0,1199,1199&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
    "play": true,
    "chars": [
@@ -1012,7 +1012,7 @@
    "play": true,
    "char": "Андрас Лефевр Моро",
    "name": "'b 'b",
-   "photo": "https://sun1-15.vkuserphoto.ru/s/v1/ig2/Au6c5LkpHAMWudi_XJksc4y47XupPcKwHSpp--nV7nBJAw9gzstcArQ9H5E13hKfWhh9yw-X7Rl8ylfw3RXCEcXu.jpg?quality=95&crop=114,114,974,974&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-47.vkuserphoto.ru/s/v1/ig2/Au6c5LkpHAMWudi_XJksc4y47XupPcKwHSpp--nV7nBJAw9gzstcArQ9H5E13hKfWhh9yw-X7Rl8ylfw3RXCEcXu.jpg?quality=95&crop=114,114,974,974&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -1027,7 +1027,7 @@
    "play": true,
    "char": "Абиссия Мирал, Этия Зофис, Шейли Элесмора, Астерия Тэлл, Валирия Лилитур, София Зофис",
    "name": "Шейли Элесмора",
-   "photo": "https://sun1-17.vkuserphoto.ru/s/v1/ig2/CFP8gW0zXRMaSMT88ORsY-j6PP22f8LC2u4dWQFJS8Q3L_JGC3jB85ra5YOGLG2UDU1qJJU3zy4sBX-wJG6q8koA.jpg?quality=95&crop=25,176,493,493&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480&ava=1&cs=100x100",
+   "photo": "https://sun1-23.vkuserphoto.ru/s/v1/ig2/Olq73Ubo_n4hb8QVixAZhqCBfOKmYN1MwFGazrewNuGqEh-FT_fiB8ur2_rxPM2TvJEM3qDxqirVhH3zzpvnTnz9.jpg?quality=95&crop=245,212,539,539&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480&ava=1&cs=100x100",
    "role": "editor",
    "left": false,
    "chars": [
@@ -1085,14 +1085,14 @@
    "name": "Артём Васильев",
    "photo": "https://sun1-29.vkuserphoto.ru/s/v1/ig2/1MetmmVJEnLTxFEZIvOyrjimtaRn7X4LQeXOMsFMKZNZY0IvAN6KapbrPRe0SFNuaHwtyofZQJrfw1da_l-U2RIb.jpg?quality=95&crop=54,58,565,565&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
    "role": "member",
-   "left": false
+   "left": true
   },
   {
    "id": 200005932387,
    "play": true,
    "char": "Сигизмунд",
-   "name": "Gizmo El Kukaracha",
-   "photo": "https://sun9-52.vkuserphoto.ru/s/v1/ig2/o9e682BsNU9doSoPgoU1GUmcwCFOqZ1NYfOTQKTlVKctUY3_f36kSGyKnVoDqEkQpdmEGuYP2C39DvyjZwRiufBa.jpg?quality=95&crop=487,137,377,377&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
+   "name": "Warlord Gizmo",
+   "photo": "https://sun1-83.vkuserphoto.ru/s/v1/ig2/lFObFLzggZ6I1EAT34ew1gL7mwjf1C5sQ4PoW-3nU6kNGHippE7h1qCggu3AE3o_HRhexzC09Oo040P04Umz2cRz.jpg?quality=95&crop=223,0,871,871&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -1109,7 +1109,7 @@
    "name": "Marble Pillars",
    "photo": "https://sun1-86.vkuserphoto.ru/s/v1/ig2/qtoNhtVm5mXflHnsiTHf-5p_fRuANr94u_s0tEZk6rRwKMG7t56_8V1pz48M0Zz9pHJKvi-bjlAGwAaPvXmxYq-3.jpg?quality=95&crop=54,10,616,616&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540&ava=1&cs=100x100",
    "role": "member",
-   "left": false
+   "left": true
   },
   {
    "id": 750992747,
@@ -1127,7 +1127,7 @@
    "name": "Владимир Калашников",
    "photo": "https://sun1-19.vkuserphoto.ru/s/v1/ig2/JSy_TAoQRZ6Dha8AaVttp7Y7j5C0mUlBEaJdjYuaIfVRF6LUPlhR5UEjLR7Qtszot9VxY0C0K9dsRWRINaD3rTJP.jpg?quality=95&crop=0,0,800,800&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
-   "left": false,
+   "left": true,
    "chars": [
     {
      "id": "cmvtq0nnmfqa",
@@ -1160,14 +1160,14 @@
    "name": "부라트 나자로프",
    "photo": "https://sun1-95.vkuserphoto.ru/s/v1/ig2/gkpf3MNSxhMZsI2brReSClE4ze817nppt07sKkCIGBN1qwNu_eDldJObHKY3XPeA0C7x8fg1yVTPvgYDbdBIwc4z.jpg?quality=96&crop=5,262,1067,1067&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
-   "left": false
+   "left": true
   },
   {
    "id": 791870316,
    "play": true,
    "char": "Кассиан Валтор",
    "name": "Щербаков Семен",
-   "photo": "https://sun1-16.vkuserphoto.ru/s/v1/ig2/TsrM6ZBGXrSZ3o3ZYWp8_UDf04ph2348YixUIP0WfVXivyhcpDifLtl7hCnmjP-25TPyDDgX3A4H70_4ECBKo-lE.jpg?quality=95&crop=1,0,734,734&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-56.vkuserphoto.ru/s/v1/ig2/VeSjVg-A5ACWQKMtiRTgZymv5UCiZDKy_gQ8m9ryfulnxLlI9sW8kicz2ZGnSc1PIvIsUmFT-B-L70JsbyFJKI3_.jpg?quality=95&crop=10,10,1237,1237&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
    "role": "member",
    "left": false,
    "chars": [
@@ -1182,12 +1182,156 @@
    "play": false,
    "char": "",
    "name": "Amelia Sedley",
-   "photo": "https://sun1-16.vkuserphoto.ru/s/v1/ig2/DynatYhvSs8jfzSoEq_ZP7n5fiF2exzWCRP8TuyQzrnfsJEGX1Xe2P6eJCU3t3EyNHGWgE8ao_llMtHLPfHgzkUL.jpg?quality=95&crop=0,0,1024,1024&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "photo": "https://sun1-56.vkuserphoto.ru/s/v1/ig2/UgPf65TEwEGWY2_6qczgxy0A9DG85cbF3tXpoTWz9X2VMtrtDP38weLZa4IomQy-xyMRv5z5F7dTNmRDQLDnl7kZ.jpg?quality=95&crop=2,89,733,733&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 200008332011,
+   "play": false,
+   "char": "",
+   "name": "Grandmaster Harwest",
+   "photo": "https://sun1-96.vkuserphoto.ru/s/v1/ig2/0purF_iQaJjwARSSCG1l-xCzVk42DeUObYDup591hTdM5U5n2ECZ8UIiJlR3yBZ5EJHrH5cLRCRKhlDvMEeXFC5O.jpg?quality=95&crop=172,188,532,532&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 62297848,
+   "play": false,
+   "char": "",
+   "name": "Олег Дуганцов",
+   "photo": "https://sun1-26.vkuserphoto.ru/s/v1/ig1/ba1MD7-2G0I8l40pYiMK9CQg8oKXbkre6xDSUGW5VaBjaQRUIKUDsRKXqy8TfKrXvfTiRA.jpg?quality=96&crop=399,132,462,462&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 141931905,
+   "play": false,
+   "char": "",
+   "name": "Кирилл Москаленко",
+   "photo": "https://sun1-47.vkuserphoto.ru/s/v1/ig2/vagk9y0oo9qw0xbj9x1TOfmoRsZdpV7D7ED7qMd-snAZBLV7pXlrwHMrQQnaUKFfp4TyVp3uuFsvNFje_HWAY15T.jpg?quality=96&crop=114,64,200,200&as=32x32,48x48,72x72,108x108,160x160&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 229062194,
+   "play": false,
+   "char": "",
+   "name": "Ева Богатова",
+   "photo": "https://sun1-94.vkuserphoto.ru/s/v1/ig2/vQUr6DcutnEjlSjMeQ0ikjJbjau6GFYKW2yL2qWcP7dDEIqz7Wtx5RbyOcXOHWx1_LseL4Gtnc0suqaig2n_ILHR.jpg?quality=95&crop=0,17,1920,1920&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 357458319,
+   "play": false,
+   "char": "",
+   "name": "Алексей Енотов",
+   "photo": "https://sun1-21.vkuserphoto.ru/s/v1/ig2/lMKE-5OFlofvZuZQUBguhrcXxZa9_9HwtAo3KN6laJaVi_Wy58JszFuwmx_yszbkk0gaoZuJ4SryqwTCQF2O7Nma.jpg?quality=95&crop=23,0,1786,1786&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 427367378,
+   "play": false,
+   "char": "",
+   "name": "Кручапа Кручараль",
+   "photo": "https://sun1-83.vkuserphoto.ru/s/v1/ig2/wOmYND77jV6dMFh749zVlXa12ixnEAYZi1TPJ31uI8_V2IeQtx20W_OgLdPFNwIkXa0YUvpys3knDIARLRsN9mad.jpg?quality=95&crop=13,1,1094,1094&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 544801061,
+   "play": false,
+   "char": "",
+   "name": "Pavel Gaboff",
+   "photo": "https://sun9-8.vkuserphoto.ru/s/v1/ig2/N4Kchx1pLnAAOQVERv74VDeNOlNsKUT5yBDcSi9PABS8BNlmJ2y_IpieIVlQtx1Hj0SO-ADp_nJUER436yWzOC_M.jpg?quality=95&crop=0,529,939,939&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 596785311,
+   "play": false,
+   "char": "",
+   "name": "Саша Донченко",
+   "photo": "https://sun1-21.vkuserphoto.ru/s/v1/ig2/c1GrgdDCaMWP7vlaV4ifOYXeDE6f6yzDKTTCP5oMmWHnozhzLU1tvDMKFGUbQuGqA1l5FBnYN-jHQoHs8XIbVVWu.jpg?quality=95&crop=79,0,948,948&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 598032087,
+   "play": false,
+   "char": "",
+   "name": "Kayn Sententia",
+   "photo": "https://sun9-37.vkuserphoto.ru/s/v1/ig2/HH5_US3Fx5aRxisrvL1kjLk6tt9EmltbvoYGd8uX66mXJSc4qvF_OVb6zYnRlIVzMJuFMGXthA8YtfqrSF6SEXjVoHHPkg.jpg?quality=95&crop=450,161,1550,1550&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 676727135,
+   "play": false,
+   "char": "",
+   "name": "Виноградная Глазировка",
+   "photo": "https://sun1-55.vkuserphoto.ru/s/v1/ig2/yoFDf0yKxisZ0HNzNLZ3ec9FsLvWy8TQYQmT82rLDtZAo8GmuJQZfrAelrcgLB-Ltkj9AmQZ7jjC9qlCq3khAute.jpg?quality=95&crop=224,56,686,686&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 741292928,
+   "play": false,
+   "char": "",
+   "name": "Петр Мощевитин",
+   "photo": "https://sun9-61.vkuserphoto.ru/s/v1/ig2/yYLoOLGdCdhEI8ZRlwZMLRVrE3AxCiw63gHjKqKx1isCcuMY738XpJ1nch-l12uiuCxyHjtKO_MPeMJaBuHK88gub8IP5w.jpg?quality=95&crop=280,1,719,719&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 820674057,
+   "play": false,
+   "char": "",
+   "name": "Капитан Жесть",
+   "photo": "https://sun1-22.vkuserphoto.ru/s/v1/ig2/JyTsh5yYhsM6zOVt2ql9ZCYg1Nalq4i_tBkEjfRPkz0BGEEGKX4WwB9oqUokPfQkD8fif8hc0F61amK-LJJRDDj5.jpg?quality=95&crop=0,276,1200,1200&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 883840115,
+   "play": false,
+   "char": "",
+   "name": "Sancta Sanctorum",
+   "photo": "https://sun9-2.vkuserphoto.ru/s/v1/ig2/obJFKLjiUxcXXr4_Kx1Fq1TTKpi8JnHV0Vr8hgI4sY_38UyekSbLWGN9MYDctBItE-uiwm2YrG8YLEYbdtx9hSGd.jpg?quality=95&crop=155,87,723,723&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 1046109436,
+   "play": false,
+   "char": "",
+   "name": "Julius Wind",
+   "photo": "https://sun1-27.vkuserphoto.ru/s/v1/ig2/HfZGgTBszEFZfgTpEc6OyvvYB2tx8zPPWncTib57OkP6vkc5t1l41N5V1Z4Fwt5Gcp1LHe34fx6CqzlrXl8Ljjr8.jpg?quality=95&crop=123,117,856,856&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 1077198190,
+   "play": false,
+   "char": "",
+   "name": "Око Планетарское",
+   "photo": "https://sun1-94.vkuserphoto.ru/s/v1/ig2/_iP-GpDGsVlKgnBxCu14af7dVGkC-ihvQgeD5SgwPg88C64FgYaD1o3FZC5HbFYxQ97yKX-UMXGjjkcHA0wGqggy.jpg?quality=95&crop=0,0,1120,1120&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080&ava=1&cs=100x100",
+   "role": "member",
+   "left": false
+  },
+  {
+   "id": 1118462162,
+   "play": false,
+   "char": "",
+   "name": "Игорь Иванов",
+   "photo": "https://sun1-95.vkuserphoto.ru/s/v1/ig2/kOGHSeLY2O3jUseqb_FR1VTsPQPElZzKv-oiRrjJR7i6cit5BabhFt77y3uhX620RYj5J7JpvIVpEdiCIdOse07h.jpg?quality=95&crop=176,150,1024,1024&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720&ava=1&cs=100x100",
    "role": "member",
    "left": false
   }
  ],
- "updated": "7 ноября 2026 г.",
+ "updated": "7 декабря 2026 г.",
  "removed": [
   {
    "id": 817093997,
