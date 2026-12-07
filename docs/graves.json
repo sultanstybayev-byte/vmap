@@ -1,6 +1,24 @@
 {
  "list": [
   {
+   "id": "gmxddwo8n",
+   "kind": "pc",
+   "n": "Гримм",
+   "pid": 879209275,
+   "cid": "cmvmt8hvv0l6",
+   "player": "Forgotten Lord",
+   "fac": "",
+   "char": {
+    "id": "cmvmt8hvv0l6",
+    "name": "Гримм"
+   },
+   "cause": "Железо вошло глубоко в сердце",
+   "date": "7 декабря",
+   "ep": "",
+   "killers": [],
+   "pts": 3
+  },
+  {
    "id": "gmxddwavg",
    "kind": "pc",
    "n": "Элио",
