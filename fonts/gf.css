@@ -1,0 +1,13 @@
+/* Шрифты Google Fonts, размещённые на сайте (SIL Open Font License 1.1). Подмножество: латиница + кириллица. */
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:300 700;font-display:swap;src:url(gf/cormorant-garamond.woff) format("woff")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:300 700;font-display:swap;src:url(gf/cormorant-garamond-italic.woff) format("woff")}
+@font-face{font-family:"Cormorant SC";font-style:normal;font-weight:600;font-display:swap;src:url(gf/cormorant-sc-600.woff) format("woff")}
+@font-face{font-family:"Cormorant SC";font-style:normal;font-weight:700;font-display:swap;src:url(gf/cormorant-sc-700.woff) format("woff")}
+@font-face{font-family:"Old Standard TT";font-style:normal;font-weight:400;font-display:swap;src:url(gf/old-standard-400.woff) format("woff")}
+@font-face{font-family:"Old Standard TT";font-style:italic;font-weight:400;font-display:swap;src:url(gf/old-standard-400i.woff) format("woff")}
+@font-face{font-family:"Old Standard TT";font-style:normal;font-weight:700;font-display:swap;src:url(gf/old-standard-700.woff) format("woff")}
+@font-face{font-family:"Ruslan Display";font-style:normal;font-weight:400;font-display:swap;src:url(gf/ruslan-display.woff) format("woff")}
+@font-face{font-family:"Kurale";font-style:normal;font-weight:400;font-display:swap;src:url(gf/kurale.woff) format("woff")}
+@font-face{font-family:"Marck Script";font-style:normal;font-weight:400;font-display:swap;src:url(gf/marck-script.woff) format("woff")}
+@font-face{font-family:"Bad Script";font-style:normal;font-weight:400;font-display:swap;src:url(gf/bad-script.woff) format("woff")}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:400 700;font-display:swap;src:url(gf/caveat.woff) format("woff")}
